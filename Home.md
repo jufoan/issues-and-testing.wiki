@@ -1,1 +1,1 @@
-Welcome to the issues-and-testing wiki!
+How-to's and other stuff.
