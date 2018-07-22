@@ -14,6 +14,8 @@ To Export an outline to dynalist.
 
 7. Go to Dynalist (I used browser interface), create a new document, position the cursor in the first node empty) in the document, then paste (cmd-v). 
 
-If you get an sync error export and import with OPML 
+If you get an sync error export and import with OPML.
+
+You will need to restructure the outline by outdenting the first level notes and deleting the first node.
 
 Viola!
