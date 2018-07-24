@@ -12,9 +12,9 @@ To Export an outline to dynalist:
 * `"<strong>"` to "**"
 * `"</strong>"` to "**"
 * `"<i>"` to "__"
-* `"<.i>"` to "__"
+* `"</i>"` to "__"
 * `"<em>"` to "__"
-* `"<em>"` to "__"
+* `"</em>"` to "__"
   
 
 4. Optionally reformat the code (Code->Reformat Code).
