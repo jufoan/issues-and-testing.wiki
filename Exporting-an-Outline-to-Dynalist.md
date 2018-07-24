@@ -4,7 +4,8 @@ To Export an outline to dynalist.
 
 2. Rename the downloaded file from *.ftml to *.html.
 
-3 Open the file in Phpstorm. Do a search and replace to eliminate all "< p >" occurrences, and another to eliminated all "< /p >" occurrences. 
+3 Open the file in Phpstorm. Do a search and replace, all occurrences, on the following strings:
+* "`<p>`" to ""  
 
 4. Reformat the code (Code->Reformat Code).
 
