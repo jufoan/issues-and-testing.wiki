@@ -27,6 +27,6 @@ To Export an outline to dynalist.
 
 If you get an sync error export and import with OPML.
 
-You will need to restructure the outline by outdenting the first level notes and deleting the first node.
+You may need to restructure the outline by outdenting the first level notes and deleting the first node.
 
 Viola!
