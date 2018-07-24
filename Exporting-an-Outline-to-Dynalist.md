@@ -17,7 +17,7 @@ To Export an outline to dynalist:
 * `"<em>"` to "__"
   
 
-4. Reformat the code (Code->Reformat Code).
+4. Optionally reformat the code (Code->Reformat Code).
 
 5. Save the file, then open the file in Safari.
 
