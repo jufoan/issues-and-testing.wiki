@@ -6,7 +6,16 @@ To Export an outline to dynalist.
 
 3 Open the file in Phpstorm. Do a search and replace, all occurrences, on the following strings:
 * `"<p>"` to ""
-* `"</p>"` to ""  
+* `"</p>"` to ""
+* `"<b>"` to "**"
+* `"</b>"` to "**"
+* `"<strong>"` to "**"
+* `"</strong>"` to "**"
+* `"<i>"` to "__"
+* `"<.i>"` to "__"
+* `"<em>"` to "__"
+* `"<em>"` to "__"
+  
 
 4. Reformat the code (Code->Reformat Code).
 
